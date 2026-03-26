@@ -5,7 +5,7 @@ import time
 # Sliding window (Velocity detection) to track transactions within a time frame
 class SlidingWindow:
     def __init__(self, max_txns, time_window_sec):
-        self, max_txns = max_txns # e.g., 3 transactions
+        self.max_txns = max_txns # e.g., 3 transactions
         self.time_window = time_window_sec #e.g. 120 seconds
         self.transactions = deque() 
         
@@ -64,5 +64,4 @@ class AccountGraph:
                     if neighbor not in visited:
                         queue.append(neighbor)
         return cluster
-    
     
