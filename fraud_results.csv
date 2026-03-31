@@ -1,0 +1,1332 @@
+card,amount,verdict,actual,anomaly_score,velocity_flag,graph_flag
+14290.0,107.95,safe,legit,35,False,True
+1974.0,107.95,safe,legit,35,False,True
+13810.0,31.95,safe,legit,35,False,True
+12582.0,834.95,FLAGGED,legit,50,False,True
+6951.0,440.99,FLAGGED,legit,40,False,True
+3681.0,19.5,safe,legit,35,False,True
+11523.0,107.95,safe,legit,35,False,True
+8320.0,209.95,FLAGGED,legit,40,False,True
+2581.0,24.5,safe,legit,35,False,True
+14502.0,30.95,safe,legit,35,False,True
+10655.0,140.5,safe,legit,35,False,True
+15066.0,108.5,safe,legit,35,False,True
+10486.0,49.0,safe,legit,35,False,True
+5033.0,47.95,safe,legit,35,False,True
+3070.0,57.95,safe,legit,35,False,True
+1083.0,25.0,safe,legit,35,False,True
+14858.0,44.99,safe,legit,35,False,True
+16132.0,226.0,FLAGGED,legit,40,False,True
+9500.0,30.0,safe,legit,35,False,True
+2803.0,50.0,safe,legit,35,False,True
+17131.0,146.0,safe,legit,35,False,True
+10947.0,311.95,FLAGGED,legit,40,False,True
+14318.0,100.0,safe,legit,35,False,True
+12341.0,200.0,safe,legit,35,False,True
+11201.0,16.918,safe,legit,0,False,False
+9354.0,335.0,FLAGGED,legit,40,False,True
+6019.0,994.0,FLAGGED,fraud,50,False,True
+3821.0,335.0,FLAGGED,legit,40,False,True
+1675.0,57.95,safe,legit,35,False,True
+4140.0,400.0,FLAGGED,legit,40,False,True
+2803.0,125.0,safe,legit,35,False,True
+12695.0,25.95,safe,legit,35,False,True
+17217.0,150.0,safe,legit,35,False,True
+7826.0,57.95,safe,legit,35,False,True
+12037.0,59.0,safe,legit,35,False,True
+18366.0,108.95,safe,fraud,35,False,True
+7861.0,335.97,FLAGGED,legit,40,False,True
+6459.0,914.0,FLAGGED,legit,50,False,True
+12306.0,150.0,safe,legit,35,False,True
+2704.0,100.0,safe,legit,35,False,True
+3553.0,57.95,safe,legit,35,False,True
+14580.0,117.0,safe,legit,35,False,True
+2695.0,311.95,FLAGGED,legit,40,False,True
+4591.0,117.0,safe,legit,35,False,True
+16972.0,59.0,safe,legit,35,False,True
+15397.0,59.0,safe,legit,35,False,True
+12615.0,113.0,safe,legit,35,False,True
+6516.0,100.0,safe,legit,35,False,True
+9500.0,61.95,safe,legit,35,False,True
+15775.0,110.0,safe,legit,35,False,True
+1342.0,209.95,FLAGGED,legit,40,False,True
+5060.0,250.0,FLAGGED,legit,40,False,True
+15081.0,117.0,safe,legit,35,False,True
+9500.0,25.0,safe,legit,35,False,True
+6984.0,200.0,safe,legit,35,False,True
+8140.0,335.0,FLAGGED,legit,40,False,True
+1847.0,117.0,safe,legit,35,False,True
+10057.0,100.0,safe,legit,35,False,True
+5964.0,115.0,safe,legit,35,False,True
+15885.0,36.787,safe,legit,0,False,False
+7585.0,50.0,safe,legit,35,False,True
+12695.0,107.95,safe,legit,35,False,True
+10023.0,109.0,safe,legit,35,False,True
+13283.0,58.0,safe,legit,35,False,True
+1724.0,150.0,safe,legit,35,False,True
+11815.0,49.0,safe,legit,35,False,True
+4353.0,497.47,FLAGGED,legit,40,False,True
+17926.0,59.0,safe,legit,35,False,True
+12577.0,65.0,safe,legit,35,False,True
+5700.0,77.95,safe,legit,35,False,True
+9500.0,107.95,FLAGGED,legit,75,True,True
+17188.0,117.0,safe,legit,35,False,True
+13249.0,35.95,safe,legit,35,False,True
+14079.0,49.0,safe,legit,35,False,True
+6530.0,39.0,safe,legit,35,False,True
+1756.0,209.95,FLAGGED,legit,40,False,True
+15497.0,49.0,safe,legit,35,False,True
+18132.0,250.0,FLAGGED,legit,40,False,True
+15322.0,25.0,safe,legit,35,False,True
+7664.0,97.0,safe,fraud,35,False,True
+9500.0,97.0,FLAGGED (blacklist),legit,35,False,True
+12695.0,117.0,safe,legit,35,False,True
+10057.0,25.0,safe,legit,35,False,True
+10486.0,50.0,safe,legit,35,False,True
+1804.0,59.0,safe,legit,35,False,True
+17188.0,209.95,FLAGGED,legit,40,False,True
+6170.0,107.95,safe,legit,35,False,True
+6344.0,95.0,safe,legit,35,False,True
+6019.0,171.0,FLAGGED (blacklist),legit,35,False,True
+2455.0,70.0,safe,legit,35,False,True
+6899.0,100.0,safe,legit,35,False,True
+14963.0,45.34,safe,legit,35,False,True
+14605.0,159.95,safe,legit,35,False,True
+10989.0,117.0,safe,legit,35,False,True
+7343.0,49.0,safe,legit,35,False,True
+9306.0,105.0,safe,legit,35,False,True
+11204.0,297.5,FLAGGED,legit,40,False,True
+13052.0,59.0,safe,legit,35,False,True
+18018.0,63.97,safe,legit,35,False,True
+2616.0,141.0,safe,legit,35,False,True
+12544.0,57.95,safe,legit,35,False,True
+15333.0,209.95,FLAGGED,legit,40,False,True
+16659.0,25.0,safe,legit,35,False,True
+13528.0,171.0,safe,legit,35,False,True
+16075.0,97.0,safe,legit,35,False,True
+6659.0,200.0,safe,legit,35,False,True
+18046.0,82.95,safe,legit,35,False,True
+10057.0,25.95,safe,legit,35,False,True
+11333.0,20.95,safe,legit,35,False,True
+9992.0,92.0,safe,legit,35,False,True
+9500.0,83.95,FLAGGED (blacklist),legit,35,False,True
+15678.0,35.95,safe,legit,35,False,True
+5409.0,298.13,FLAGGED,legit,40,False,True
+3786.0,226.0,FLAGGED,legit,40,False,True
+7676.0,117.0,safe,legit,35,False,True
+14502.0,48.95,safe,legit,35,False,True
+13526.0,554.0,FLAGGED,fraud,50,False,True
+8695.0,137.0,safe,legit,35,False,True
+6019.0,1104.0,FLAGGED (blacklist),legit,100,True,True
+7664.0,50.0,safe,legit,35,False,True
+9316.0,311.95,FLAGGED,legit,40,False,True
+5822.0,59.0,safe,legit,35,False,True
+4141.0,425.95,FLAGGED,legit,40,False,True
+9500.0,214.0,FLAGGED (blacklist),legit,80,True,True
+4463.0,77.95,safe,legit,35,False,True
+5121.0,55.95,safe,legit,35,False,True
+3178.0,559.39,FLAGGED,legit,50,False,True
+1939.0,77.0,safe,legit,35,False,True
+9500.0,150.0,FLAGGED (blacklist),legit,35,False,True
+7919.0,35.95,safe,legit,35,False,True
+11207.0,97.0,safe,legit,35,False,True
+14858.0,30.95,safe,legit,35,False,True
+18227.0,25.0,safe,legit,35,False,True
+16132.0,88.95,FLAGGED (blacklist),legit,35,False,True
+9400.0,61.95,safe,legit,35,False,True
+15385.0,289.95,FLAGGED,legit,40,False,True
+6019.0,164.97,FLAGGED (blacklist),legit,75,True,True
+1702.0,57.95,safe,legit,35,False,True
+7585.0,186.0,safe,legit,35,False,True
+3682.0,226.0,FLAGGED,legit,40,False,True
+6174.0,59.0,safe,legit,35,False,True
+12725.0,30.95,safe,legit,35,False,True
+15986.0,34.99,safe,legit,35,False,True
+6542.0,67.95,safe,legit,35,False,True
+1310.0,218.0,FLAGGED,legit,40,False,True
+9175.0,59.0,safe,legit,35,False,True
+7919.0,59.0,safe,legit,35,False,True
+13260.0,300.0,FLAGGED,legit,40,False,True
+6019.0,100.0,FLAGGED (blacklist),legit,75,True,True
+17465.0,47.95,safe,legit,35,False,True
+5262.0,108.31,safe,legit,35,False,True
+2581.0,56.5,safe,legit,35,False,True
+14858.0,117.0,safe,legit,35,False,True
+6584.0,59.0,safe,legit,35,False,True
+1545.0,50.0,safe,legit,35,False,True
+6019.0,994.0,FLAGGED (blacklist),fraud,50,False,True
+12695.0,55.0,safe,legit,35,False,True
+13528.0,50.0,safe,legit,35,False,True
+4662.0,226.0,FLAGGED,legit,40,False,True
+13676.0,30.0,safe,legit,35,False,True
+5254.0,280.0,safe,legit,5,False,False
+12695.0,280.0,FLAGGED,legit,80,True,True
+12839.0,117.0,safe,legit,35,False,True
+16075.0,107.95,safe,legit,35,False,True
+7585.0,82.95,safe,legit,35,False,True
+12839.0,48.95,safe,legit,35,False,True
+16790.0,30.95,safe,legit,35,False,True
+13249.0,107.95,safe,legit,35,False,True
+17726.0,49.0,safe,legit,35,False,True
+10023.0,112.99,safe,legit,35,False,True
+6951.0,117.0,FLAGGED (blacklist),legit,35,False,True
+13230.0,78.5,safe,legit,35,False,True
+16255.0,35.95,safe,legit,35,False,True
+4860.0,100.0,safe,legit,35,False,True
+7337.0,57.95,safe,legit,35,False,True
+9400.0,57.95,safe,legit,35,False,True
+6530.0,67.95,safe,legit,35,False,True
+7919.0,200.0,safe,fraud,35,False,True
+16659.0,150.0,safe,legit,35,False,True
+10112.0,59.0,safe,legit,35,False,True
+14858.0,37.0,FLAGGED,legit,75,True,True
+16255.0,117.0,safe,legit,35,False,True
+8528.0,49.0,safe,legit,35,False,True
+5220.0,59.0,safe,legit,35,False,True
+9500.0,117.0,FLAGGED (blacklist),legit,35,False,True
+17188.0,42.0,FLAGGED (blacklist),legit,35,False,True
+15484.0,29.95,safe,legit,35,False,True
+5629.0,125.0,safe,legit,35,False,True
+13780.0,20.0,safe,legit,35,False,True
+9992.0,93.43,safe,legit,35,False,True
+7207.0,49.0,safe,legit,35,False,True
+1874.0,44.0,safe,legit,35,False,True
+16659.0,34.0,FLAGGED,legit,75,True,True
+1333.0,200.0,safe,legit,35,False,True
+13982.0,300.0,FLAGGED,fraud,40,False,True
+5293.0,49.0,safe,legit,35,False,True
+7815.0,49.0,safe,legit,35,False,True
+5033.0,49.0,safe,legit,35,False,True
+8394.0,226.0,FLAGGED,legit,40,False,True
+16568.0,125.0,safe,legit,35,False,True
+11641.0,36.95,safe,legit,35,False,True
+9500.0,445.0,FLAGGED (blacklist),legit,80,True,True
+6889.0,100.0,safe,legit,35,False,True
+1922.0,57.95,safe,legit,35,False,True
+3895.0,300.0,FLAGGED,legit,40,False,True
+6207.0,34.0,safe,legit,35,False,True
+9689.0,59.0,safe,legit,35,False,True
+5033.0,117.0,safe,legit,35,False,True
+14444.0,59.0,safe,legit,35,False,True
+12544.0,58.95,safe,legit,35,False,True
+8830.0,40.0,safe,legit,35,False,True
+5121.0,33.95,safe,legit,35,False,True
+1939.0,174.0,safe,legit,35,False,True
+18136.0,250.0,FLAGGED,legit,40,False,True
+15678.0,92.99,safe,legit,35,False,True
+12677.0,72.0,safe,legit,35,False,True
+5938.0,525.0,FLAGGED,legit,50,False,True
+18132.0,59.0,FLAGGED (blacklist),legit,35,False,True
+12695.0,226.0,FLAGGED (blacklist),legit,80,True,True
+7508.0,17.37,safe,legit,35,False,True
+13481.0,34.5,safe,legit,35,False,True
+17610.0,57.95,safe,legit,35,False,True
+11302.0,1640.95,FLAGGED,legit,60,False,True
+12686.0,583.68,FLAGGED,legit,50,False,True
+1333.0,35.95,safe,legit,35,False,True
+14014.0,26.95,safe,legit,35,False,True
+5978.0,82.95,safe,legit,35,False,True
+11218.0,59.0,safe,legit,35,False,True
+12598.0,160.95,safe,legit,35,False,True
+14426.0,200.95,FLAGGED,legit,40,False,True
+2884.0,32.0,safe,legit,35,False,True
+16075.0,445.0,FLAGGED,legit,80,True,True
+15385.0,34.0,FLAGGED (blacklist),legit,35,False,True
+14858.0,160.95,FLAGGED (blacklist),legit,75,True,True
+6530.0,34.0,FLAGGED,legit,75,True,True
+11157.0,149.95,safe,legit,35,False,True
+6019.0,250.0,FLAGGED (blacklist),legit,40,False,True
+7919.0,59.0,safe,legit,35,False,True
+12839.0,117.0,FLAGGED,legit,75,True,True
+3682.0,50.0,FLAGGED (blacklist),legit,35,False,True
+2755.0,60.0,safe,legit,35,False,True
+5033.0,43.97,FLAGGED,legit,75,True,True
+1214.0,374.2,FLAGGED,legit,40,False,True
+6457.0,99.95,safe,legit,35,False,True
+9803.0,48.95,safe,legit,35,False,True
+8320.0,26.99,FLAGGED (blacklist),legit,35,False,True
+7919.0,226.0,FLAGGED,legit,40,False,True
+15316.0,47.95,safe,legit,35,False,True
+17817.0,226.0,FLAGGED,legit,40,False,True
+17098.0,226.0,FLAGGED,legit,40,False,True
+16085.0,884.0,FLAGGED,legit,50,False,True
+12891.0,85.95,safe,legit,35,False,True
+1546.0,10.0,safe,legit,35,False,True
+2228.0,558.46,FLAGGED,legit,50,False,True
+2538.0,59.0,safe,legit,35,False,True
+11218.0,30.95,safe,legit,35,False,True
+18370.0,49.0,safe,legit,35,False,True
+3178.0,150.0,FLAGGED (blacklist),legit,35,False,True
+6070.0,59.0,safe,legit,0,False,False
+5110.0,25.0,safe,legit,35,False,True
+16982.0,57.95,safe,legit,35,False,True
+4591.0,107.95,safe,legit,35,False,True
+1764.0,57.95,safe,legit,35,False,True
+9175.0,159.95,safe,legit,35,False,True
+1342.0,59.0,FLAGGED (blacklist),legit,35,False,True
+14543.0,36.612,safe,legit,0,False,False
+8920.0,59.0,safe,legit,35,False,True
+13249.0,335.0,FLAGGED,legit,40,False,True
+4141.0,82.95,FLAGGED (blacklist),legit,35,False,True
+13780.0,77.0,safe,legit,35,False,True
+15775.0,106.0,safe,legit,35,False,True
+16132.0,117.0,FLAGGED (blacklist),legit,35,False,True
+15066.0,1272.75,FLAGGED,legit,60,False,True
+14128.0,226.0,FLAGGED,legit,40,False,True
+10989.0,117.0,safe,legit,35,False,True
+11162.0,59.63,safe,legit,35,False,True
+13511.0,524.95,FLAGGED,legit,50,False,True
+3821.0,95.0,FLAGGED (blacklist),legit,35,False,True
+9500.0,65.0,FLAGGED (blacklist),legit,75,True,True
+11207.0,57.95,safe,legit,35,False,True
+3484.0,554.0,FLAGGED,legit,50,False,True
+17490.0,150.0,safe,legit,35,False,True
+1764.0,53.97,safe,legit,35,False,True
+9472.0,50.0,safe,legit,35,False,True
+17118.0,59.0,safe,legit,35,False,True
+7919.0,107.95,FLAGGED (blacklist),legit,35,False,True
+13526.0,460.0,FLAGGED (blacklist),fraud,40,False,True
+5017.0,25.0,safe,legit,35,False,True
+11815.0,311.95,FLAGGED,legit,40,False,True
+4472.0,83.5,safe,legit,35,False,True
+7636.0,117.0,safe,legit,35,False,True
+4029.0,60.0,safe,legit,35,False,True
+10349.0,100.0,safe,legit,35,False,True
+2455.0,100.0,safe,legit,35,False,True
+9964.0,40.0,safe,legit,35,False,True
+12396.0,24.5,safe,legit,35,False,True
+18132.0,117.0,FLAGGED (blacklist),legit,35,False,True
+9500.0,67.95,FLAGGED (blacklist),legit,75,True,True
+15446.0,107.95,safe,legit,35,False,True
+13810.0,49.0,safe,legit,35,False,True
+17399.0,82.0,safe,fraud,35,False,True
+7919.0,59.0,FLAGGED (blacklist),legit,35,False,True
+13009.0,171.0,safe,legit,35,False,True
+3689.0,117.0,safe,legit,35,False,True
+1359.0,57.95,safe,legit,35,False,True
+12783.0,50.0,safe,legit,35,False,True
+17868.0,100.0,safe,legit,35,False,True
+7919.0,59.0,FLAGGED (blacklist),legit,35,False,True
+18246.0,50.0,safe,legit,35,False,True
+8287.0,10.0,safe,legit,35,False,True
+4571.0,25.95,safe,legit,35,False,True
+13780.0,107.95,FLAGGED,legit,75,True,True
+7919.0,498.39,FLAGGED (blacklist),legit,80,True,True
+18132.0,59.0,FLAGGED (blacklist),legit,75,True,True
+17188.0,49.0,FLAGGED (blacklist),legit,35,False,True
+12577.0,58.95,safe,legit,35,False,True
+8776.0,39.0,safe,legit,35,False,True
+7585.0,25.0,safe,legit,35,False,True
+11207.0,58.97,safe,legit,35,False,True
+15528.0,47.95,safe,legit,35,False,True
+12839.0,97.95,FLAGGED (blacklist),legit,35,False,True
+12839.0,57.95,FLAGGED (blacklist),legit,35,False,True
+6394.0,20.0,safe,legit,35,False,True
+3859.0,56.5,safe,legit,35,False,True
+15416.0,56.0,safe,legit,35,False,True
+12839.0,554.0,FLAGGED (blacklist),legit,50,False,True
+5954.0,25.0,safe,legit,35,False,True
+7861.0,130.5,FLAGGED (blacklist),legit,35,False,True
+10616.0,226.0,FLAGGED,legit,40,False,True
+12695.0,44.0,FLAGGED (blacklist),legit,75,True,True
+7901.0,502.95,FLAGGED,legit,50,False,True
+16582.0,213.0,FLAGGED,fraud,40,False,True
+2616.0,309.89,FLAGGED,legit,40,False,True
+16883.0,171.0,safe,legit,35,False,True
+2803.0,44.0,FLAGGED,legit,75,True,True
+17370.0,23.0,safe,legit,35,False,True
+9787.0,209.95,FLAGGED,legit,40,False,True
+14229.0,34.5,safe,legit,35,False,True
+4144.0,100.0,safe,legit,35,False,True
+17400.0,59.0,safe,fraud,35,False,True
+2755.0,141.0,safe,legit,35,False,True
+7826.0,53.25,safe,legit,35,False,True
+15124.0,24.5,safe,legit,35,False,True
+12598.0,451.55,FLAGGED,legit,40,False,True
+12839.0,44.5,FLAGGED (blacklist),legit,35,False,True
+14092.0,107.95,safe,legit,35,False,True
+1939.0,35.95,FLAGGED,legit,75,True,True
+12544.0,29.0,safe,legit,35,False,True
+13621.0,107.95,safe,legit,35,False,True
+4030.0,39.0,safe,legit,35,False,True
+18018.0,77.95,safe,legit,35,False,True
+15142.0,171.0,safe,legit,35,False,True
+14858.0,30.0,FLAGGED (blacklist),legit,75,True,True
+11106.0,100.0,safe,legit,35,False,True
+7963.0,36.95,safe,legit,35,False,True
+8787.0,42.95,safe,legit,35,False,True
+10349.0,87.95,safe,legit,35,False,True
+9500.0,77.0,FLAGGED (blacklist),fraud,75,True,True
+4591.0,39.0,safe,legit,35,False,True
+15063.0,100.0,safe,legit,35,False,True
+3277.0,34.0,safe,legit,35,False,True
+2616.0,1529.95,FLAGGED (blacklist),legit,100,True,True
+3166.0,127.95,safe,legit,35,False,True
+4663.0,46.95,safe,legit,35,False,True
+13143.0,20.0,safe,legit,35,False,True
+8802.0,100.0,safe,legit,35,False,True
+16132.0,49.0,FLAGGED (blacklist),legit,35,False,True
+17399.0,554.0,FLAGGED,legit,50,False,True
+11157.0,48.95,safe,legit,35,False,True
+9749.0,92.0,safe,legit,35,False,True
+6174.0,57.95,safe,legit,35,False,True
+17055.0,107.95,safe,legit,35,False,True
+11728.0,57.95,safe,legit,35,False,True
+12037.0,34.0,safe,legit,35,False,True
+8406.0,100.0,safe,legit,35,False,True
+4591.0,54.0,safe,legit,35,False,True
+2377.0,117.0,safe,legit,35,False,True
+8823.0,107.95,safe,legit,35,False,True
+9992.0,107.95,FLAGGED,legit,75,True,True
+9749.0,59.0,safe,legit,35,False,True
+5033.0,280.0,FLAGGED (blacklist),legit,80,True,True
+6174.0,67.95,FLAGGED,legit,75,True,True
+9678.0,50.0,safe,legit,35,False,True
+1342.0,57.95,FLAGGED (blacklist),legit,75,True,True
+12253.0,59.0,safe,legit,35,False,True
+1682.0,49.0,safe,legit,35,False,True
+15885.0,56.143,safe,legit,0,False,False
+11899.0,58.95,safe,legit,35,False,True
+8684.0,92.0,safe,legit,35,False,True
+2236.0,44.5,safe,legit,35,False,True
+10930.0,107.95,safe,legit,35,False,True
+10486.0,117.0,safe,legit,35,False,True
+2884.0,43.95,safe,legit,35,False,True
+4526.0,28.95,safe,legit,35,False,True
+8900.0,39.0,safe,legit,35,False,True
+5409.0,256.29,FLAGGED (blacklist),legit,40,False,True
+12501.0,280.0,FLAGGED,legit,40,False,True
+1837.0,107.95,safe,legit,35,False,True
+11218.0,57.95,safe,legit,35,False,True
+13964.0,226.0,FLAGGED,legit,40,False,True
+17400.0,200.0,safe,legit,35,False,True
+14649.0,59.0,safe,legit,35,False,True
+8320.0,102.95,FLAGGED (blacklist),legit,35,False,True
+13234.0,189.95,safe,legit,35,False,True
+16659.0,10.0,FLAGGED (blacklist),legit,35,False,True
+18132.0,42.95,FLAGGED (blacklist),legit,75,True,True
+5558.0,43.95,safe,legit,35,False,True
+9043.0,201.0,FLAGGED,legit,40,False,True
+9112.0,107.95,safe,legit,35,False,True
+10486.0,204.97,FLAGGED,legit,40,False,True
+9500.0,209.95,FLAGGED (blacklist),legit,80,True,True
+15562.0,73.5,safe,legit,35,False,True
+17399.0,57.95,FLAGGED (blacklist),legit,75,True,True
+11106.0,50.0,safe,legit,35,False,True
+7919.0,107.95,FLAGGED (blacklist),legit,75,True,True
+10616.0,100.0,FLAGGED (blacklist),legit,35,False,True
+3181.0,125.0,safe,legit,35,False,True
+1857.0,50.0,safe,legit,35,False,True
+1444.0,44.99,safe,legit,35,False,True
+4571.0,141.0,safe,legit,35,False,True
+17675.0,50.0,safe,legit,35,False,True
+12695.0,49.0,FLAGGED (blacklist),fraud,75,True,True
+9500.0,335.0,FLAGGED (blacklist),legit,80,True,True
+16085.0,35.95,FLAGGED (blacklist),legit,35,False,True
+15497.0,57.95,safe,legit,35,False,True
+12695.0,445.0,FLAGGED (blacklist),legit,80,True,True
+12544.0,97.0,safe,legit,35,False,True
+10776.0,58.0,safe,fraud,35,False,True
+6019.0,1870.4,FLAGGED (blacklist),legit,100,True,True
+15128.0,24.0,safe,legit,35,False,True
+12501.0,30.95,FLAGGED (blacklist),legit,35,False,True
+12945.0,280.0,FLAGGED,legit,40,False,True
+16132.0,35.95,FLAGGED (blacklist),legit,75,True,True
+4531.0,35.95,safe,legit,35,False,True
+11443.0,27.97,safe,legit,35,False,True
+1804.0,35.95,safe,legit,35,False,True
+11106.0,50.0,FLAGGED,legit,75,True,True
+16101.0,445.0,FLAGGED,legit,40,False,True
+17188.0,97.0,FLAGGED (blacklist),legit,35,False,True
+17188.0,117.0,FLAGGED (blacklist),legit,75,True,True
+9909.0,774.0,FLAGGED,legit,50,False,True
+17254.0,107.95,safe,legit,35,False,True
+17399.0,77.0,FLAGGED (blacklist),legit,75,True,True
+6019.0,250.0,FLAGGED (blacklist),legit,80,True,True
+11218.0,159.95,safe,legit,35,False,True
+4436.0,171.0,safe,legit,35,False,True
+6019.0,75.0,FLAGGED (blacklist),fraud,75,True,True
+11319.0,59.0,safe,legit,35,False,True
+15066.0,108.5,FLAGGED (blacklist),legit,75,True,True
+11815.0,35.95,FLAGGED (blacklist),legit,75,True,True
+3554.0,100.0,safe,legit,35,False,True
+8406.0,75.0,safe,legit,35,False,True
+6530.0,107.95,FLAGGED (blacklist),legit,75,True,True
+5700.0,25.0,safe,legit,35,False,True
+17055.0,77.0,safe,legit,35,False,True
+13749.0,100.0,safe,legit,35,False,True
+15757.0,171.0,safe,legit,35,False,True
+14290.0,15.0,safe,legit,35,False,True
+10908.0,25.95,safe,legit,35,False,True
+16560.0,59.0,safe,legit,35,False,True
+5158.0,117.0,safe,legit,35,False,True
+4030.0,271.92,FLAGGED,legit,40,False,True
+10230.0,67.95,safe,legit,35,False,True
+17947.0,200.0,safe,legit,35,False,True
+4436.0,87.0,safe,legit,35,False,True
+12695.0,49.0,FLAGGED (blacklist),legit,75,True,True
+15063.0,150.0,safe,legit,35,False,True
+2884.0,58.95,safe,legit,35,False,True
+4151.0,57.95,safe,legit,35,False,True
+13511.0,57.95,FLAGGED (blacklist),legit,35,False,True
+7815.0,12.97,safe,legit,35,False,True
+2803.0,2104.84,FLAGGED (blacklist),legit,100,True,True
+9002.0,117.0,safe,legit,35,False,True
+9500.0,117.0,FLAGGED (blacklist),legit,75,True,True
+15063.0,150.0,safe,legit,35,False,True
+8481.0,107.95,safe,legit,35,False,True
+10447.0,13.95,safe,legit,35,False,True
+7919.0,117.0,FLAGGED (blacklist),legit,75,True,True
+10776.0,47.95,safe,legit,35,False,True
+13833.0,335.0,FLAGGED,legit,40,False,True
+15597.0,54.5,safe,legit,35,False,True
+3479.0,42.95,safe,legit,35,False,True
+2692.0,77.0,safe,legit,35,False,True
+8474.0,117.0,safe,legit,35,False,True
+12972.0,107.95,safe,legit,35,False,True
+11207.0,225.0,FLAGGED,legit,40,False,True
+15651.0,25.95,safe,legit,35,False,True
+2307.0,30.95,safe,legit,35,False,True
+7585.0,355.0,FLAGGED,legit,80,True,True
+7638.0,35.95,safe,legit,35,False,True
+12544.0,100.0,safe,legit,35,False,True
+1524.0,30.95,safe,legit,35,False,True
+9175.0,437.0,FLAGGED,legit,40,False,True
+9500.0,107.95,FLAGGED (blacklist),legit,75,True,True
+7005.0,26.95,safe,legit,35,False,True
+2704.0,24.0,safe,legit,35,False,True
+9811.0,500.0,FLAGGED,legit,40,False,True
+16727.0,723.94,FLAGGED,legit,50,False,True
+15066.0,146.0,FLAGGED (blacklist),legit,75,True,True
+15185.0,57.95,safe,legit,35,False,True
+2744.0,49.0,safe,legit,35,False,True
+12577.0,52.95,safe,legit,35,False,True
+16632.0,171.0,safe,legit,35,False,True
+6019.0,25.0,FLAGGED (blacklist),legit,75,True,True
+10447.0,82.95,safe,legit,35,False,True
+3278.0,150.0,safe,legit,35,False,True
+15651.0,199.95,safe,legit,35,False,True
+4759.0,60.0,safe,legit,35,False,True
+12695.0,117.0,FLAGGED (blacklist),legit,75,True,True
+15986.0,30.95,safe,legit,35,False,True
+6550.0,107.95,safe,legit,35,False,True
+8493.0,527.0,FLAGGED,legit,50,False,True
+17399.0,49.0,FLAGGED (blacklist),legit,75,True,True
+2803.0,107.95,FLAGGED (blacklist),legit,75,True,True
+17523.0,25.0,safe,legit,35,False,True
+6211.0,1000.0,FLAGGED,legit,50,False,True
+15377.0,209.95,FLAGGED,legit,40,False,True
+12501.0,57.95,FLAGGED (blacklist),fraud,75,True,True
+15006.0,107.95,safe,legit,35,False,True
+14858.0,107.95,FLAGGED (blacklist),legit,75,True,True
+11815.0,49.0,FLAGGED (blacklist),legit,75,True,True
+4532.0,209.95,FLAGGED,legit,40,False,True
+8414.0,29.0,safe,legit,35,False,True
+11106.0,59.0,FLAGGED (blacklist),legit,35,False,True
+9323.0,117.0,safe,legit,35,False,True
+17188.0,317.5,FLAGGED (blacklist),legit,80,True,True
+7224.0,59.0,safe,legit,35,False,True
+8225.0,57.95,safe,legit,35,False,True
+8528.0,107.95,safe,legit,35,False,True
+2392.0,108.95,safe,legit,35,False,True
+16661.0,50.0,safe,legit,35,False,True
+15500.0,50.0,safe,legit,0,False,False
+4967.0,405.0,FLAGGED,legit,40,False,True
+3605.0,105.0,safe,legit,35,False,True
+6019.0,100.0,FLAGGED (blacklist),legit,75,True,True
+14102.0,422.5,FLAGGED,legit,40,False,True
+5374.0,98.5,safe,legit,35,False,True
+15457.0,159.95,safe,legit,35,False,True
+4507.0,200.0,safe,legit,35,False,True
+6741.0,200.0,safe,legit,35,False,True
+9480.0,46.95,safe,legit,35,False,True
+1563.0,112.0,safe,legit,35,False,True
+12544.0,60.0,FLAGGED,legit,75,True,True
+18268.0,150.0,safe,legit,35,False,True
+14128.0,100.0,FLAGGED (blacklist),legit,35,False,True
+11162.0,87.95,safe,legit,35,False,True
+3747.0,1044.95,FLAGGED,legit,60,False,True
+9537.0,171.0,safe,legit,35,False,True
+9500.0,48.95,FLAGGED (blacklist),legit,75,True,True
+2114.0,57.95,safe,legit,35,False,True
+5844.0,117.0,safe,legit,35,False,True
+2803.0,5.0,FLAGGED (blacklist),legit,75,True,True
+7664.0,117.0,safe,legit,35,False,True
+12582.0,39.0,FLAGGED (blacklist),legit,35,False,True
+17188.0,25.0,FLAGGED (blacklist),legit,75,True,True
+2772.0,50.0,safe,legit,35,False,True
+1377.0,117.0,safe,legit,35,False,True
+10486.0,200.0,FLAGGED (blacklist),legit,75,True,True
+6668.0,149.99,safe,fraud,35,False,True
+6019.0,100.0,FLAGGED (blacklist),fraud,75,True,True
+8073.0,47.95,safe,legit,35,False,True
+6550.0,107.95,safe,legit,35,False,True
+4272.0,54.5,safe,legit,35,False,True
+8469.0,209.95,FLAGGED,legit,40,False,True
+9197.0,155.47,safe,legit,35,False,True
+1363.0,39.0,safe,legit,35,False,True
+15497.0,456.14,FLAGGED,legit,80,True,True
+2392.0,25.95,safe,legit,35,False,True
+17131.0,36.95,safe,legit,35,False,True
+16115.0,107.95,safe,legit,35,False,True
+7468.0,30.0,safe,legit,35,False,True
+1675.0,57.95,safe,legit,35,False,True
+12418.0,25.95,safe,legit,35,False,True
+5466.0,25.95,safe,legit,35,False,True
+18020.0,59.0,safe,legit,35,False,True
+4030.0,25.95,FLAGGED (blacklist),legit,75,True,True
+10112.0,48.95,safe,legit,35,False,True
+14754.0,47.95,safe,legit,35,False,True
+15333.0,528.0,FLAGGED (blacklist),legit,50,False,True
+17055.0,141.0,FLAGGED,legit,75,True,True
+7815.0,59.0,safe,legit,35,False,True
+11802.0,117.0,safe,legit,35,False,True
+9500.0,47.95,FLAGGED (blacklist),legit,35,False,True
+15592.0,414.17,FLAGGED,legit,40,False,True
+2803.0,47.95,FLAGGED (blacklist),legit,75,True,True
+1893.0,134.95,safe,legit,35,False,True
+6019.0,100.0,FLAGGED (blacklist),legit,75,True,True
+8117.0,47.95,safe,legit,35,False,True
+18132.0,554.0,FLAGGED (blacklist),legit,50,False,True
+13814.0,261.95,FLAGGED,legit,40,False,True
+10057.0,42.95,safe,legit,35,False,True
+7919.0,130.95,FLAGGED (blacklist),legit,75,True,True
+17400.0,97.0,FLAGGED,legit,75,True,True
+10613.0,44.95,safe,legit,35,False,True
+13307.0,49.5,safe,legit,35,False,True
+1764.0,49.0,FLAGGED,legit,75,True,True
+13616.0,255.0,FLAGGED,legit,40,False,True
+2408.0,49.0,safe,legit,35,False,True
+12148.0,226.0,FLAGGED,legit,40,False,True
+8701.0,50.0,safe,legit,35,False,True
+12932.0,49.0,safe,legit,35,False,True
+18095.0,57.95,safe,legit,35,False,True
+14079.0,30.95,safe,legit,35,False,True
+15651.0,141.0,safe,legit,35,False,True
+1974.0,77.0,safe,legit,35,False,True
+18375.0,209.95,FLAGGED,legit,40,False,True
+3687.0,100.0,safe,legit,35,False,True
+14649.0,100.0,safe,legit,35,False,True
+16632.0,171.0,safe,legit,35,False,True
+9500.0,29.0,FLAGGED (blacklist),legit,35,False,True
+16116.0,77.0,safe,legit,35,False,True
+1409.0,117.0,safe,legit,35,False,True
+2303.0,107.95,safe,legit,35,False,True
+13149.0,57.95,safe,legit,35,False,True
+10023.0,201.0,FLAGGED,legit,40,False,True
+13234.0,57.95,safe,legit,35,False,True
+17131.0,87.95,FLAGGED,legit,75,True,True
+11922.0,44.0,safe,legit,35,False,True
+6335.0,49.0,safe,legit,35,False,True
+16659.0,100.0,FLAGGED (blacklist),legit,35,False,True
+16188.0,59.0,safe,legit,35,False,True
+13108.0,161.0,safe,fraud,35,False,True
+3821.0,344.77,FLAGGED (blacklist),legit,80,True,True
+5089.0,134.95,safe,legit,35,False,True
+1675.0,5.0,safe,legit,35,False,True
+16075.0,166.99,FLAGGED (blacklist),legit,35,False,True
+10057.0,57.95,safe,legit,35,False,True
+1175.0,57.95,safe,legit,35,False,True
+12970.0,141.0,safe,legit,35,False,True
+12544.0,32.5,FLAGGED (blacklist),legit,75,True,True
+1001.0,29.0,safe,legit,35,False,True
+5663.0,72.95,safe,legit,35,False,True
+6019.0,50.0,FLAGGED (blacklist),legit,75,True,True
+8058.0,141.0,safe,legit,35,False,True
+16075.0,50.0,FLAGGED (blacklist),legit,35,False,True
+3821.0,107.95,FLAGGED (blacklist),legit,75,True,True
+12758.0,445.0,FLAGGED,legit,40,False,True
+10509.0,77.0,safe,legit,35,False,True
+11849.0,209.95,FLAGGED,legit,40,False,True
+15066.0,209.95,FLAGGED (blacklist),legit,80,True,True
+9749.0,280.0,FLAGGED,fraud,80,True,True
+12695.0,21.95,FLAGGED (blacklist),legit,75,True,True
+3055.0,77.0,safe,legit,35,False,True
+1675.0,29.0,FLAGGED,legit,75,True,True
+4436.0,1929.95,FLAGGED,legit,60,False,True
+12544.0,57.95,FLAGGED (blacklist),legit,35,False,True
+17868.0,100.0,safe,legit,35,False,True
+7638.0,47.95,safe,legit,35,False,True
+11218.0,57.95,FLAGGED,legit,75,True,True
+11207.0,59.0,FLAGGED (blacklist),legit,75,True,True
+1565.0,304.84,FLAGGED,legit,40,False,True
+15773.0,107.95,safe,legit,35,False,True
+10023.0,77.0,FLAGGED (blacklist),legit,75,True,True
+5951.0,275.99,FLAGGED,legit,40,False,True
+7585.0,44.5,FLAGGED (blacklist),legit,75,True,True
+15063.0,75.0,FLAGGED,legit,75,True,True
+18211.0,59.0,safe,legit,35,False,True
+1770.0,30.95,safe,legit,35,False,True
+14858.0,59.0,FLAGGED (blacklist),legit,35,False,True
+4436.0,63.97,FLAGGED (blacklist),legit,35,False,True
+14079.0,59.0,safe,legit,35,False,True
+8378.0,1260.5,FLAGGED,legit,60,False,True
+14643.0,335.0,FLAGGED,legit,40,False,True
+6053.0,55.0,safe,legit,35,False,True
+18132.0,150.0,FLAGGED (blacklist),legit,35,False,True
+12738.0,53.0,safe,legit,35,False,True
+3682.0,1104.0,FLAGGED (blacklist),legit,60,False,True
+17188.0,335.0,FLAGGED (blacklist),legit,80,True,True
+10235.0,87.0,safe,legit,35,False,True
+15066.0,226.0,FLAGGED (blacklist),legit,80,True,True
+16560.0,57.95,safe,legit,35,False,True
+11556.0,50.0,safe,legit,35,False,True
+1906.0,54.0,safe,legit,35,False,True
+12932.0,39.0,safe,legit,35,False,True
+12839.0,107.95,FLAGGED (blacklist),legit,75,True,True
+2616.0,941.1,FLAGGED (blacklist),legit,90,True,True
+9500.0,34.0,FLAGGED (blacklist),legit,75,True,True
+18343.0,226.0,FLAGGED,legit,40,False,True
+16132.0,100.0,FLAGGED (blacklist),legit,75,True,True
+14998.0,49.0,safe,legit,35,False,True
+17723.0,58.95,safe,legit,35,False,True
+6019.0,250.0,FLAGGED (blacklist),legit,80,True,True
+8320.0,130.5,FLAGGED (blacklist),legit,35,False,True
+6951.0,312.95,FLAGGED (blacklist),legit,40,False,True
+17598.0,171.0,safe,legit,35,False,True
+14079.0,59.0,safe,legit,35,False,True
+6019.0,226.0,FLAGGED (blacklist),legit,80,True,True
+2884.0,159.95,safe,legit,35,False,True
+17480.0,335.0,FLAGGED,legit,40,False,True
+15066.0,390.0,FLAGGED (blacklist),legit,80,True,True
+11157.0,445.0,FLAGGED,legit,80,True,True
+11106.0,100.0,FLAGGED (blacklist),legit,35,False,True
+6855.0,390.0,FLAGGED,legit,40,False,True
+12694.0,196.0,safe,legit,35,False,True
+7508.0,26.37,safe,legit,35,False,True
+3277.0,100.0,safe,legit,35,False,True
+10023.0,29.0,FLAGGED (blacklist),legit,75,True,True
+12839.0,117.0,FLAGGED (blacklist),legit,75,True,True
+15775.0,56.0,FLAGGED,legit,75,True,True
+12839.0,107.95,FLAGGED (blacklist),legit,75,True,True
+6019.0,300.0,FLAGGED (blacklist),legit,40,False,True
+12577.0,54.5,safe,legit,35,False,True
+12077.0,171.0,safe,legit,35,False,True
+4272.0,829.95,FLAGGED,legit,50,False,True
+5305.0,57.95,safe,legit,35,False,True
+14479.0,150.0,safe,legit,35,False,True
+10486.0,150.0,FLAGGED (blacklist),legit,75,True,True
+16672.0,687.95,FLAGGED,legit,50,False,True
+10150.0,107.95,safe,legit,35,False,True
+10795.0,79.95,safe,legit,35,False,True
+5492.0,107.95,safe,legit,35,False,True
+18268.0,214.0,FLAGGED,legit,40,False,True
+8113.0,48.95,safe,legit,35,False,True
+7815.0,47.95,safe,legit,35,False,True
+12598.0,25.95,FLAGGED (blacklist),legit,75,True,True
+10057.0,49.0,safe,legit,35,False,True
+17999.0,92.0,safe,fraud,35,False,True
+10616.0,6.0,FLAGGED (blacklist),legit,35,False,True
+10023.0,209.95,FLAGGED (blacklist),legit,80,True,True
+1444.0,30.95,safe,legit,35,False,True
+3470.0,117.0,safe,legit,35,False,True
+17399.0,35.95,FLAGGED (blacklist),legit,75,True,True
+10652.0,226.0,FLAGGED,legit,40,False,True
+10112.0,39.41,FLAGGED,legit,75,True,True
+1214.0,67.95,FLAGGED (blacklist),legit,35,False,True
+11839.0,59.0,safe,legit,35,False,True
+3210.0,25.0,safe,legit,35,False,True
+16132.0,160.95,FLAGGED (blacklist),legit,75,True,True
+16986.0,81.0,safe,legit,35,False,True
+14143.0,91.95,safe,legit,35,False,True
+6481.0,209.95,FLAGGED,legit,40,False,True
+3801.0,30.95,safe,legit,35,False,True
+14182.0,57.95,safe,legit,35,False,True
+2234.0,108.5,safe,legit,35,False,True
+16972.0,35.95,safe,legit,35,False,True
+7585.0,335.0,FLAGGED (blacklist),legit,80,True,True
+10023.0,510.49,FLAGGED (blacklist),legit,90,True,True
+15775.0,106.0,FLAGGED (blacklist),legit,75,True,True
+14290.0,100.0,safe,legit,35,False,True
+11862.0,2110.51,FLAGGED,legit,60,False,True
+5033.0,77.0,FLAGGED (blacklist),legit,75,True,True
+7919.0,59.0,FLAGGED (blacklist),legit,35,False,True
+4908.0,117.0,safe,legit,35,False,True
+3682.0,219.95,FLAGGED (blacklist),legit,80,True,True
+17399.0,57.95,FLAGGED (blacklist),legit,75,True,True
+1675.0,87.95,FLAGGED (blacklist),legit,75,True,True
+7508.0,50.0,safe,legit,35,False,True
+9992.0,171.0,FLAGGED (blacklist),legit,75,True,True
+9500.0,108.5,FLAGGED (blacklist),legit,75,True,True
+3821.0,171.0,FLAGGED (blacklist),legit,75,True,True
+12544.0,171.0,FLAGGED (blacklist),legit,35,False,True
+2979.0,97.0,safe,legit,35,False,True
+18227.0,226.0,FLAGGED,legit,40,False,True
+12577.0,29.0,safe,legit,35,False,True
+1444.0,41.95,safe,legit,35,False,True
+12501.0,21.95,FLAGGED (blacklist),legit,75,True,True
+7462.0,117.0,safe,legit,35,False,True
+2157.0,39.0,safe,legit,35,False,True
+9500.0,117.0,FLAGGED (blacklist),legit,75,True,True
+6328.0,94.0,safe,legit,35,False,True
+6741.0,35.0,safe,legit,35,False,True
+6344.0,160.5,safe,legit,35,False,True
+17188.0,92.95,FLAGGED (blacklist),legit,75,True,True
+10960.0,200.0,safe,legit,35,False,True
+4090.0,25.95,safe,legit,35,False,True
+7919.0,107.95,FLAGGED (blacklist),legit,35,False,True
+12581.0,50.0,safe,legit,35,False,True
+4995.0,100.0,safe,legit,35,False,True
+11465.0,50.0,safe,legit,35,False,True
+9500.0,335.0,FLAGGED (blacklist),legit,80,True,True
+3090.0,77.0,safe,legit,35,False,True
+13203.0,34.0,safe,legit,35,False,True
+13780.0,73.5,FLAGGED (blacklist),legit,35,False,True
+3917.0,100.0,safe,legit,35,False,True
+8394.0,117.0,FLAGGED (blacklist),legit,35,False,True
+12544.0,200.0,FLAGGED (blacklist),legit,35,False,True
+7508.0,87.0,safe,legit,35,False,True
+16560.0,49.95,safe,legit,35,False,True
+9049.0,68.95,safe,legit,35,False,True
+9480.0,57.95,safe,legit,35,False,True
+16560.0,47.95,safe,legit,35,False,True
+15497.0,58.95,FLAGGED (blacklist),legit,35,False,True
+12577.0,29.95,FLAGGED,legit,75,True,True
+7919.0,107.95,FLAGGED (blacklist),legit,75,True,True
+17188.0,107.95,FLAGGED (blacklist),legit,75,True,True
+1724.0,50.0,safe,legit,35,False,True
+17055.0,29.0,FLAGGED (blacklist),legit,75,True,True
+9500.0,34.0,FLAGGED (blacklist),legit,35,False,True
+4490.0,236.95,FLAGGED,fraud,40,False,True
+17607.0,68.5,safe,legit,35,False,True
+9995.0,35.95,safe,legit,35,False,True
+6156.0,19.0,safe,legit,35,False,True
+17458.0,59.0,safe,legit,35,False,True
+3821.0,311.95,FLAGGED (blacklist),legit,80,True,True
+3821.0,161.0,FLAGGED (blacklist),legit,75,True,True
+1546.0,48.95,safe,legit,35,False,True
+7508.0,107.95,safe,legit,35,False,True
+15066.0,58.0,FLAGGED (blacklist),legit,35,False,True
+16560.0,52.95,FLAGGED,legit,75,True,True
+1444.0,884.0,FLAGGED,legit,50,False,True
+17188.0,57.95,FLAGGED (blacklist),legit,75,True,True
+1675.0,15.0,FLAGGED (blacklist),legit,75,True,True
+10505.0,864.58,FLAGGED,legit,50,False,True
+14392.0,57.95,safe,legit,35,False,True
+15066.0,108.95,FLAGGED (blacklist),legit,35,False,True
+3508.0,226.0,FLAGGED,legit,40,False,True
+12582.0,92.0,FLAGGED (blacklist),legit,35,False,True
+9112.0,50.0,safe,legit,35,False,True
+16085.0,47.95,FLAGGED (blacklist),legit,35,False,True
+8695.0,117.0,safe,legit,35,False,True
+4702.0,47.95,safe,legit,35,False,True
+3821.0,57.95,FLAGGED (blacklist),legit,75,True,True
+7919.0,107.95,FLAGGED (blacklist),legit,75,True,True
+4663.0,49.0,safe,legit,35,False,True
+13623.0,97.0,safe,fraud,35,False,True
+12645.0,50.0,safe,legit,35,False,True
+2616.0,78.5,FLAGGED (blacklist),legit,35,False,True
+2616.0,300.0,FLAGGED (blacklist),legit,40,False,True
+16132.0,25.95,FLAGGED (blacklist),legit,75,True,True
+10112.0,57.95,FLAGGED (blacklist),legit,75,True,True
+14318.0,40.0,safe,legit,35,False,True
+4436.0,25.0,FLAGGED (blacklist),legit,75,True,True
+17055.0,50.0,FLAGGED (blacklist),legit,35,False,True
+10960.0,58.95,safe,legit,35,False,True
+7919.0,150.0,FLAGGED (blacklist),legit,75,True,True
+9500.0,34.95,FLAGGED (blacklist),legit,35,False,True
+14213.0,41.95,safe,legit,35,False,True
+7170.0,226.0,FLAGGED,legit,40,False,True
+11157.0,35.95,FLAGGED (blacklist),legit,35,False,True
+14170.0,524.95,FLAGGED,legit,50,False,True
+9959.0,88.5,safe,legit,35,False,True
+17114.0,77.95,safe,legit,35,False,True
+17188.0,15.0,FLAGGED (blacklist),legit,75,True,True
+6344.0,100.0,safe,legit,35,False,True
+6517.0,54.5,safe,legit,35,False,True
+1675.0,107.95,FLAGGED (blacklist),legit,75,True,True
+12695.0,554.0,FLAGGED (blacklist),legit,90,True,True
+18132.0,49.0,FLAGGED (blacklist),legit,75,True,True
+5291.0,75.0,safe,legit,35,False,True
+7815.0,186.0,FLAGGED,legit,75,True,True
+10112.0,117.0,FLAGGED (blacklist),legit,75,True,True
+5287.0,57.95,safe,legit,35,False,True
+6571.0,107.95,safe,legit,35,False,True
+6019.0,146.0,FLAGGED (blacklist),legit,35,False,True
+14858.0,59.0,FLAGGED (blacklist),legit,35,False,True
+15968.0,32.0,safe,legit,35,False,True
+14540.0,77.0,safe,legit,35,False,True
+1373.0,139.95,safe,legit,35,False,True
+10112.0,30.95,FLAGGED (blacklist),legit,75,True,True
+10112.0,57.95,FLAGGED (blacklist),legit,75,True,True
+4030.0,226.0,FLAGGED (blacklist),legit,40,False,True
+10057.0,28.95,safe,legit,35,False,True
+16632.0,15.0,safe,legit,35,False,True
+5882.0,107.95,safe,legit,35,False,True
+15484.0,57.95,safe,legit,35,False,True
+12932.0,59.0,FLAGGED,legit,75,True,True
+3056.0,280.0,FLAGGED,legit,40,False,True
+2261.0,25.0,safe,legit,35,False,True
+16873.0,100.0,safe,legit,35,False,True
+12695.0,23.5,FLAGGED (blacklist),legit,75,True,True
+18132.0,57.95,FLAGGED (blacklist),legit,75,True,True
+5691.0,24.0,safe,legit,35,False,True
+1906.0,5.0,safe,legit,35,False,True
+11218.0,117.0,FLAGGED (blacklist),legit,75,True,True
+15063.0,169.0,FLAGGED (blacklist),legit,35,False,True
+17714.0,150.0,safe,fraud,35,False,True
+17321.0,311.95,FLAGGED,legit,40,False,True
+2939.0,54.0,safe,fraud,35,False,True
+1333.0,573.0,FLAGGED,legit,50,False,True
+18132.0,117.0,FLAGGED (blacklist),legit,35,False,True
+1214.0,75.0,FLAGGED (blacklist),legit,35,False,True
+16075.0,25.0,FLAGGED (blacklist),legit,75,True,True
+1893.0,50.0,safe,legit,35,False,True
+13991.0,59.0,safe,legit,35,False,True
+16659.0,250.0,FLAGGED (blacklist),legit,80,True,True
+12042.0,160.5,safe,legit,35,False,True
+14706.0,25.95,safe,legit,35,False,True
+10057.0,30.95,FLAGGED,legit,75,True,True
+9447.0,994.0,FLAGGED,legit,50,False,True
+6288.0,226.0,FLAGGED,legit,40,False,True
+10112.0,59.0,FLAGGED (blacklist),legit,75,True,True
+2445.0,97.0,safe,legit,35,False,True
+13979.0,100.0,safe,legit,35,False,True
+7861.0,67.95,FLAGGED (blacklist),legit,75,True,True
+17188.0,39.0,FLAGGED (blacklist),legit,75,True,True
+12695.0,77.0,FLAGGED (blacklist),legit,75,True,True
+12622.0,54.5,safe,legit,35,False,True
+9803.0,50.0,safe,legit,35,False,True
+3056.0,15.85,FLAGGED (blacklist),legit,35,False,True
+12779.0,209.95,FLAGGED,legit,40,False,True
+16132.0,55.95,FLAGGED (blacklist),legit,75,True,True
+15368.0,107.95,safe,legit,35,False,True
+10241.0,47.95,safe,legit,35,False,True
+7407.0,59.0,safe,legit,35,False,True
+17342.0,87.95,safe,legit,35,False,True
+7468.0,108.5,safe,legit,35,False,True
+4988.0,107.95,safe,legit,35,False,True
+11031.0,171.0,safe,fraud,35,False,True
+14259.0,311.95,FLAGGED,legit,40,False,True
+15497.0,210.95,FLAGGED (blacklist),legit,40,False,True
+7919.0,25.0,FLAGGED (blacklist),legit,75,True,True
+16883.0,226.0,FLAGGED,legit,40,False,True
+9500.0,34.0,FLAGGED (blacklist),legit,75,True,True
+15497.0,104.5,FLAGGED (blacklist),legit,35,False,True
+15597.0,54.5,safe,legit,35,False,True
+9500.0,59.0,FLAGGED (blacklist),fraud,75,True,True
+2803.0,107.95,FLAGGED (blacklist),legit,75,True,True
+2307.0,42.95,safe,legit,35,False,True
+3687.0,150.0,safe,legit,35,False,True
+10894.0,25.0,safe,legit,0,False,False
+2455.0,50.0,FLAGGED,legit,75,True,True
+12839.0,107.95,FLAGGED (blacklist),legit,75,True,True
+6170.0,822.0,FLAGGED,legit,50,False,True
+12386.0,150.5,safe,legit,35,False,True
+4806.0,550.0,FLAGGED,legit,50,False,True
+6019.0,100.0,FLAGGED (blacklist),legit,75,True,True
+13844.0,10.0,safe,legit,35,False,True
+1731.0,97.0,safe,legit,35,False,True
+4663.0,131.0,safe,legit,35,False,True
+4014.0,29.0,safe,legit,35,False,True
+16075.0,100.0,FLAGGED (blacklist),legit,35,False,True
+7919.0,92.95,FLAGGED (blacklist),legit,75,True,True
+7861.0,49.0,FLAGGED (blacklist),legit,75,True,True
+6663.0,146.0,safe,legit,35,False,True
+7585.0,109.0,FLAGGED (blacklist),legit,75,True,True
+17400.0,411.95,FLAGGED (blacklist),legit,40,False,True
+9803.0,289.69,FLAGGED,legit,80,True,True
+6019.0,100.0,FLAGGED (blacklist),legit,75,True,True
+10682.0,994.0,FLAGGED,legit,50,False,True
+13249.0,54.0,FLAGGED (blacklist),legit,35,False,True
+9500.0,213.0,FLAGGED (blacklist),legit,80,True,True
+2261.0,100.0,safe,legit,35,False,True
+11201.0,26.935,safe,legit,0,False,False
+6019.0,50.0,FLAGGED (blacklist),legit,75,True,True
+16982.0,57.95,safe,legit,35,False,True
+3821.0,100.0,FLAGGED (blacklist),legit,75,True,True
+11157.0,107.0,FLAGGED (blacklist),legit,35,False,True
+17122.0,15.95,safe,legit,35,False,True
+3681.0,25.95,safe,legit,35,False,True
+15066.0,88.95,FLAGGED (blacklist),legit,75,True,True
+17188.0,317.5,FLAGGED (blacklist),legit,80,True,True
+2455.0,299.86,FLAGGED (blacklist),legit,40,False,True
+10743.0,107.95,safe,legit,35,False,True
+10591.0,150.0,safe,legit,35,False,True
+9002.0,226.0,FLAGGED,legit,40,False,True
+9485.0,50.0,safe,legit,35,False,True
+7919.0,41.0,FLAGGED (blacklist),legit,75,True,True
+1450.0,20.0,safe,legit,35,False,True
+12695.0,24.5,FLAGGED (blacklist),legit,75,True,True
+7224.0,19.97,safe,legit,35,False,True
+9602.0,49.0,safe,legit,35,False,True
+9680.0,47.95,safe,legit,35,False,True
+13481.0,614.0,FLAGGED,legit,50,False,True
+2803.0,87.95,FLAGGED (blacklist),legit,75,True,True
+16435.0,57.95,safe,legit,35,False,True
+9500.0,77.95,FLAGGED (blacklist),legit,75,True,True
+7585.0,150.0,FLAGGED (blacklist),legit,35,False,True
+9311.0,84.69,safe,legit,35,False,True
+16075.0,100.0,FLAGGED (blacklist),legit,35,False,True
+2803.0,150.0,FLAGGED (blacklist),legit,75,True,True
+7119.0,57.95,safe,legit,35,False,True
+14079.0,54.0,safe,legit,35,False,True
+1078.0,59.0,safe,legit,35,False,True
+17131.0,57.95,FLAGGED (blacklist),legit,35,False,True
+2884.0,159.95,safe,legit,35,False,True
+16053.0,100.0,safe,legit,35,False,True
+12501.0,40.0,FLAGGED (blacklist),legit,75,True,True
+17347.0,57.95,safe,legit,35,False,True
+12686.0,57.95,FLAGGED (blacklist),legit,35,False,True
+4090.0,75.0,safe,legit,35,False,True
+15333.0,100.0,FLAGGED (blacklist),legit,35,False,True
+9500.0,57.0,FLAGGED (blacklist),legit,75,True,True
+16659.0,100.0,FLAGGED (blacklist),legit,75,True,True
+16672.0,107.95,FLAGGED (blacklist),legit,35,False,True
+2538.0,47.95,safe,legit,35,False,True
+3605.0,47.95,safe,legit,35,False,True
+6197.0,107.95,safe,legit,35,False,True
+12686.0,54.5,FLAGGED (blacklist),legit,35,False,True
+4208.0,335.0,FLAGGED,legit,40,False,True
+13810.0,34.0,FLAGGED,legit,75,True,True
+12839.0,87.0,FLAGGED (blacklist),legit,75,True,True
+18298.0,500.0,FLAGGED,legit,40,False,True
+10616.0,75.0,FLAGGED (blacklist),legit,35,False,True
+11233.0,59.0,safe,legit,35,False,True
+17055.0,49.0,FLAGGED (blacklist),legit,35,False,True
+11121.0,39.0,safe,legit,35,False,True
+16852.0,100.0,safe,legit,35,False,True
+12308.0,59.0,safe,legit,35,False,True
+11233.0,59.0,safe,legit,35,False,True
+15359.0,405.47,FLAGGED,legit,40,False,True
+17035.0,30.0,safe,legit,35,False,True
+7381.0,50.0,safe,legit,35,False,True
+2560.0,315.0,FLAGGED,legit,40,False,True
+5409.0,100.0,FLAGGED (blacklist),legit,75,True,True
+4151.0,100.0,safe,legit,35,False,True
+2538.0,31.0,FLAGGED,legit,75,True,True
+17188.0,107.95,FLAGGED (blacklist),legit,75,True,True
+15066.0,233.95,FLAGGED (blacklist),legit,80,True,True
+11899.0,57.95,safe,legit,35,False,True
+12544.0,59.0,FLAGGED (blacklist),legit,35,False,True
+16255.0,103.97,safe,legit,35,False,True
+3821.0,250.0,FLAGGED (blacklist),legit,80,True,True
+17131.0,69.95,FLAGGED (blacklist),legit,35,False,True
+17400.0,48.95,FLAGGED (blacklist),legit,35,False,True
+12544.0,100.0,FLAGGED (blacklist),legit,75,True,True
+17188.0,29.0,FLAGGED (blacklist),legit,75,True,True
+10260.0,107.95,safe,legit,35,False,True
+4527.0,107.95,safe,legit,35,False,True
+15077.0,39.0,safe,legit,35,False,True
+17188.0,107.95,FLAGGED (blacklist),legit,75,True,True
+17188.0,35.13,FLAGGED (blacklist),legit,75,True,True
+9959.0,25.95,safe,legit,35,False,True
+10162.0,47.95,safe,legit,35,False,True
+16566.0,311.95,FLAGGED,legit,40,False,True
+17868.0,59.0,FLAGGED,legit,75,True,True
+10023.0,30.95,FLAGGED (blacklist),legit,75,True,True
+13307.0,44.0,safe,legit,35,False,True
+14292.0,57.95,safe,legit,35,False,True
+15847.0,171.0,safe,legit,35,False,True
+17188.0,58.95,FLAGGED (blacklist),legit,35,False,True
+12694.0,100.0,safe,legit,35,False,True
+11690.0,50.0,safe,legit,35,False,True
+12037.0,108.5,safe,legit,35,False,True
+8821.0,226.0,FLAGGED,legit,40,False,True
+10486.0,100.0,FLAGGED (blacklist),legit,75,True,True
+18132.0,159.95,FLAGGED (blacklist),legit,35,False,True
+15066.0,10.0,FLAGGED (blacklist),legit,35,False,True
+8284.0,47.95,safe,legit,35,False,True
+16232.0,67.95,safe,legit,35,False,True
+9500.0,77.0,FLAGGED (blacklist),legit,75,True,True
+14653.0,57.95,safe,legit,35,False,True
+10112.0,59.0,FLAGGED (blacklist),legit,75,True,True
+14259.0,22.97,FLAGGED (blacklist),legit,35,False,True
+17361.0,59.0,safe,legit,35,False,True
+14960.0,261.95,FLAGGED,legit,40,False,True
+7978.0,150.0,safe,legit,35,False,True
+4115.0,100.0,safe,legit,35,False,True
+15385.0,87.95,FLAGGED (blacklist),legit,35,False,True
+7919.0,39.0,FLAGGED (blacklist),legit,75,True,True
+12501.0,29.0,FLAGGED (blacklist),legit,75,True,True
+1906.0,117.0,safe,legit,35,False,True
+2443.0,25.0,safe,legit,35,False,True
+6550.0,11.0,FLAGGED,legit,75,True,True
+16630.0,35.95,safe,legit,35,False,True
+9500.0,159.95,FLAGGED (blacklist),legit,75,True,True
+11839.0,65.0,safe,legit,35,False,True
+11839.0,39.0,FLAGGED,legit,75,True,True
+1618.0,59.0,safe,legit,35,False,True
+16659.0,30.0,FLAGGED (blacklist),legit,75,True,True
+8058.0,146.0,safe,legit,35,False,True
+15990.0,205.95,FLAGGED,legit,40,False,True
+11096.0,10.0,safe,legit,35,False,True
+14532.0,67.95,safe,legit,35,False,True
+6174.0,774.0,FLAGGED (blacklist),legit,90,True,True
+2489.0,3234.43,FLAGGED,legit,60,False,True
+4153.0,317.5,FLAGGED,legit,40,False,True
+1893.0,75.0,FLAGGED,legit,75,True,True
+15756.0,10.0,safe,legit,35,False,True
+12577.0,141.0,FLAGGED (blacklist),legit,75,True,True
+12695.0,49.0,FLAGGED (blacklist),legit,75,True,True
+6054.0,57.95,safe,legit,35,False,True
+10057.0,117.0,FLAGGED (blacklist),legit,75,True,True
+7919.0,44.0,FLAGGED (blacklist),legit,75,True,True
+6741.0,311.95,FLAGGED,legit,40,False,True
+1974.0,248.0,FLAGGED,legit,80,True,True
+16132.0,100.0,FLAGGED (blacklist),legit,35,False,True
+17122.0,97.0,safe,legit,35,False,True
+17188.0,97.0,FLAGGED (blacklist),legit,35,False,True
+10616.0,150.0,FLAGGED (blacklist),legit,75,True,True
+12116.0,117.0,safe,legit,35,False,True
+4806.0,192.95,FLAGGED (blacklist),legit,35,False,True
+7861.0,382.34,FLAGGED (blacklist),legit,80,True,True
+12544.0,103.95,FLAGGED (blacklist),legit,75,True,True
+4067.0,117.0,safe,legit,35,False,True
+12866.0,50.0,safe,legit,35,False,True
+6174.0,87.0,FLAGGED (blacklist),legit,75,True,True
+7919.0,34.0,FLAGGED (blacklist),legit,75,True,True
+8727.0,159.95,safe,legit,35,False,True
+18249.0,25.95,safe,legit,35,False,True
+9500.0,35.95,FLAGGED (blacklist),legit,75,True,True
+17188.0,1011.62,FLAGGED (blacklist),legit,100,True,True
+15399.0,41.95,safe,legit,35,False,True
+12695.0,117.0,FLAGGED (blacklist),legit,75,True,True
+12615.0,107.95,safe,legit,35,False,True
+16979.0,44.0,safe,legit,35,False,True
+14065.0,107.95,safe,legit,35,False,True
+10876.0,27.068,safe,fraud,0,False,False
+9335.0,183.0,safe,legit,35,False,True
+9500.0,107.95,FLAGGED (blacklist),legit,75,True,True
+17188.0,59.0,FLAGGED (blacklist),legit,75,True,True
+12002.0,103.95,safe,legit,35,False,True
+13734.0,59.0,safe,legit,35,False,True
+6054.0,50.0,safe,legit,35,False,True
+5961.0,255.97,FLAGGED,legit,40,False,True
+17333.0,511.95,FLAGGED,legit,50,False,True
+8481.0,107.95,safe,legit,35,False,True
+6016.0,92.95,safe,legit,35,False,True
+16972.0,280.0,FLAGGED,legit,80,True,True
+1974.0,263.0,FLAGGED (blacklist),legit,80,True,True
+6019.0,335.0,FLAGGED (blacklist),legit,80,True,True
+12484.0,57.95,safe,legit,35,False,True
+15066.0,50.0,FLAGGED (blacklist),legit,35,False,True
+6832.0,2400.9,FLAGGED,legit,60,False,True
+11503.0,87.0,safe,legit,35,False,True
+2616.0,68.5,FLAGGED (blacklist),legit,75,True,True
+1893.0,405.35,FLAGGED (blacklist),legit,80,True,True
+11207.0,213.0,FLAGGED (blacklist),legit,80,True,True
+18132.0,35.95,FLAGGED (blacklist),legit,75,True,True
+18132.0,49.0,FLAGGED (blacklist),legit,75,True,True
+10930.0,57.95,safe,legit,35,False,True
+1804.0,29.0,safe,legit,35,False,True
+6877.0,25.95,safe,legit,35,False,True
+14214.0,34.5,safe,legit,35,False,True
+8691.0,29.0,safe,legit,35,False,True
+12695.0,554.0,FLAGGED (blacklist),legit,90,True,True
+13045.0,58.95,safe,legit,35,False,True
+6053.0,1364.0,FLAGGED,legit,60,False,True
+8320.0,59.0,FLAGGED (blacklist),legit,75,True,True
+15385.0,78.95,FLAGGED (blacklist),legit,35,False,True
+7676.0,107.95,safe,legit,35,False,True
+10023.0,333.0,FLAGGED (blacklist),legit,80,True,True
+6019.0,50.0,FLAGGED (blacklist),legit,75,True,True
+14741.0,59.0,safe,legit,35,False,True
+7207.0,59.0,safe,fraud,35,False,True
+15678.0,49.0,FLAGGED,legit,75,True,True
+11127.0,20.0,safe,legit,35,False,True
+4151.0,75.0,safe,legit,35,False,True
+1906.0,57.95,safe,legit,35,False,True
+12695.0,59.0,FLAGGED (blacklist),legit,75,True,True
+3368.0,171.0,safe,legit,35,False,True
+12839.0,311.95,FLAGGED (blacklist),legit,80,True,True
+10166.0,117.0,safe,legit,35,False,True
+7279.0,117.0,safe,legit,35,False,True
+2616.0,50.0,FLAGGED (blacklist),legit,75,True,True
+13960.0,34.0,safe,legit,35,False,True
+9749.0,500.0,FLAGGED (blacklist),legit,80,True,True
+13819.0,100.0,safe,legit,35,False,True
+7919.0,53.97,FLAGGED (blacklist),legit,35,False,True
+8320.0,100.0,FLAGGED (blacklist),legit,35,False,True
+16150.0,20.0,safe,legit,35,False,True
+10594.0,25.95,safe,legit,35,False,True
+1939.0,335.0,FLAGGED (blacklist),legit,80,True,True
+6170.0,117.0,FLAGGED (blacklist),legit,35,False,True
+11839.0,50.0,FLAGGED (blacklist),legit,75,True,True
+14482.0,31.0,safe,legit,35,False,True
+17286.0,100.0,safe,legit,35,False,True
+16659.0,300.0,FLAGGED (blacklist),legit,80,True,True
+13809.0,150.0,safe,legit,35,False,True
+9002.0,35.95,FLAGGED (blacklist),legit,35,False,True
+12501.0,47.95,FLAGGED (blacklist),legit,75,True,True
+1906.0,57.95,FLAGGED,legit,75,True,True
+11839.0,49.0,FLAGGED (blacklist),legit,75,True,True
+14426.0,159.95,FLAGGED (blacklist),legit,35,False,True
+18246.0,50.0,safe,legit,35,False,True
+10776.0,29.0,safe,legit,35,False,True
+12686.0,34.0,FLAGGED (blacklist),legit,35,False,True
+12805.0,92.0,safe,legit,35,False,True
+1532.0,35.95,safe,legit,35,False,True
+5167.0,44.5,safe,legit,35,False,True
+3166.0,34.0,safe,legit,35,False,True
+12577.0,48.95,FLAGGED (blacklist),legit,35,False,True
+14822.0,107.95,safe,legit,35,False,True
+3553.0,54.0,safe,legit,35,False,True
+8117.0,226.0,FLAGGED,legit,40,False,True
+11919.0,49.0,safe,legit,35,False,True
+5973.0,335.0,safe,legit,5,False,False
+3283.0,105.0,safe,legit,35,False,True
+4030.0,49.0,FLAGGED (blacklist),legit,35,False,True
+1137.0,109.0,safe,legit,35,False,True
+14727.0,73.5,safe,legit,35,False,True
+16767.0,226.0,FLAGGED,legit,40,False,True
+16923.0,149.95,safe,legit,35,False,True
+8033.0,34.0,safe,legit,35,False,True
+2686.0,107.95,safe,legit,35,False,True
+13883.0,117.0,safe,legit,35,False,True
+4272.0,2000.95,FLAGGED (blacklist),legit,60,False,True
+9175.0,59.0,FLAGGED (blacklist),legit,75,True,True
+1764.0,77.95,FLAGGED (blacklist),legit,75,True,True
+7710.0,20.95,safe,legit,35,False,True
+3154.0,40.179,safe,legit,0,False,False
+6877.0,171.0,safe,legit,35,False,True
+2455.0,117.0,FLAGGED (blacklist),legit,35,False,True
+2646.0,55.95,safe,legit,35,False,True
+3602.0,1507.95,FLAGGED,legit,60,False,True
+12977.0,49.0,safe,legit,35,False,True
+18249.0,30.95,safe,legit,35,False,True
+15185.0,58.95,safe,legit,35,False,True
+11157.0,117.0,FLAGGED (blacklist),legit,35,False,True
+1675.0,15.95,FLAGGED (blacklist),legit,75,True,True
+16132.0,117.0,FLAGGED (blacklist),legit,35,False,True
+9500.0,280.0,FLAGGED (blacklist),legit,80,True,True
+2914.0,47.95,safe,legit,35,False,True
+5521.0,39.0,safe,legit,35,False,True
+7669.0,108.5,safe,legit,35,False,True
+18335.0,54.5,safe,legit,35,False,True
+10186.0,49.0,safe,legit,35,False,True
+16560.0,77.0,FLAGGED (blacklist),legit,75,True,True
+5751.0,50.0,safe,legit,35,False,True
+15063.0,40.0,FLAGGED (blacklist),legit,35,False,True
+6832.0,25.0,FLAGGED (blacklist),legit,35,False,True
+17669.0,50.0,safe,legit,35,False,True
+15063.0,209.95,FLAGGED (blacklist),legit,80,True,True
+14025.0,146.0,safe,legit,35,False,True
+4293.0,57.95,safe,legit,35,False,True
+2361.0,57.95,safe,legit,35,False,True
+4702.0,59.0,safe,legit,35,False,True
+12598.0,206.0,FLAGGED (blacklist),legit,80,True,True
+7164.0,150.0,safe,legit,35,False,True
+10112.0,49.0,FLAGGED (blacklist),legit,75,True,True
+10057.0,335.0,FLAGGED (blacklist),legit,80,True,True
+9002.0,97.0,FLAGGED (blacklist),legit,35,False,True
+9500.0,100.0,FLAGGED (blacklist),legit,75,True,True
+18132.0,390.0,FLAGGED (blacklist),legit,80,True,True
+17188.0,84.0,FLAGGED (blacklist),legit,75,True,True
+1675.0,60.97,FLAGGED (blacklist),legit,75,True,True
+7919.0,29.0,FLAGGED (blacklist),legit,35,False,True
+7585.0,59.0,FLAGGED (blacklist),legit,35,False,True
+2616.0,554.0,FLAGGED (blacklist),legit,90,True,True
+17593.0,445.0,FLAGGED,legit,40,False,True
+13964.0,209.95,FLAGGED (blacklist),legit,40,False,True
+10057.0,42.95,FLAGGED (blacklist),legit,75,True,True
+7919.0,107.95,FLAGGED (blacklist),legit,75,True,True
+10313.0,119.95,safe,legit,35,False,True
+15385.0,25.95,FLAGGED (blacklist),legit,35,False,True
+8117.0,59.0,FLAGGED (blacklist),legit,35,False,True
+10616.0,159.95,FLAGGED (blacklist),legit,75,True,True
+1214.0,100.0,FLAGGED (blacklist),legit,75,True,True
+15238.0,146.0,safe,legit,35,False,True
+16188.0,25.95,safe,legit,35,False,True
+11815.0,59.0,FLAGGED (blacklist),legit,75,True,True
+15066.0,25.0,FLAGGED (blacklist),legit,75,True,True
+9479.0,299.32,FLAGGED,legit,40,False,True
+2803.0,24.0,FLAGGED (blacklist),fraud,75,True,True
+7689.0,167.0,safe,legit,35,False,True
+16632.0,117.0,FLAGGED,legit,75,True,True
+1057.0,82.95,safe,legit,35,False,True
+15066.0,26.5,FLAGGED (blacklist),legit,75,True,True
+15627.0,34.0,safe,legit,35,False,True
+12839.0,107.95,FLAGGED (blacklist),legit,75,True,True
+4983.0,25.0,safe,legit,35,False,True
+13469.0,35.95,safe,legit,35,False,True
+2671.0,29.0,safe,legit,35,False,True
+16560.0,49.0,FLAGGED (blacklist),legit,75,True,True
+12686.0,44.5,FLAGGED (blacklist),legit,35,False,True
+1939.0,67.95,FLAGGED (blacklist),legit,75,True,True
+14165.0,57.95,safe,legit,35,False,True
+16972.0,59.0,FLAGGED (blacklist),legit,35,False,True
+7919.0,57.95,FLAGGED (blacklist),legit,75,True,True
+8394.0,542.0,FLAGGED (blacklist),legit,50,False,True
+5700.0,117.0,FLAGGED,legit,75,True,True
+7207.0,49.0,FLAGGED,legit,75,True,True
+10505.0,30.95,FLAGGED (blacklist),legit,35,False,True
+2884.0,55.95,FLAGGED,legit,75,True,True
+14080.0,47.95,safe,legit,35,False,True
+8538.0,39.0,safe,legit,35,False,True
+15205.0,335.0,FLAGGED,legit,40,False,True
+9436.0,57.95,safe,legit,35,False,True
+15400.0,329.95,FLAGGED,legit,40,False,True
+7835.0,226.0,FLAGGED,legit,40,False,True
+2616.0,35.0,FLAGGED (blacklist),legit,75,True,True
+12839.0,100.0,FLAGGED (blacklist),legit,75,True,True
+12695.0,55.0,FLAGGED (blacklist),legit,75,True,True
+5002.0,45.95,safe,legit,35,False,True
+15124.0,107.95,safe,legit,35,False,True
+10616.0,117.0,FLAGGED (blacklist),legit,75,True,True
+8117.0,39.95,FLAGGED (blacklist),legit,35,False,True
+13462.0,312.49,FLAGGED,legit,40,False,True
+2939.0,200.0,safe,legit,35,False,True
+11157.0,57.95,FLAGGED (blacklist),legit,75,True,True
+5396.0,55.0,safe,legit,35,False,True
+2581.0,20.95,safe,legit,35,False,True
+18268.0,300.0,FLAGGED (blacklist),legit,80,True,True
+15406.0,30.0,safe,legit,35,False,True
+14128.0,59.0,FLAGGED (blacklist),legit,35,False,True
+17188.0,108.95,FLAGGED (blacklist),legit,75,True,True
+7508.0,108.43,safe,legit,35,False,True
+1284.0,107.95,safe,legit,35,False,True
+9818.0,35.95,safe,legit,35,False,True
+9803.0,300.0,FLAGGED (blacklist),legit,80,True,True
+11503.0,181.99,safe,legit,35,False,True
+17188.0,48.95,FLAGGED (blacklist),legit,75,True,True
+11879.0,59.0,safe,legit,35,False,True
+7815.0,335.0,FLAGGED (blacklist),legit,80,True,True
+10776.0,58.43,safe,legit,35,False,True
+13073.0,47.95,safe,legit,35,False,True
+4806.0,75.0,FLAGGED (blacklist),legit,35,False,True
+18132.0,47.95,FLAGGED (blacklist),legit,75,True,True
+6019.0,87.0,FLAGGED (blacklist),legit,75,True,True
+4475.0,100.0,safe,legit,0,False,False
+5724.0,41.0,safe,legit,35,False,True
+5394.0,85.0,safe,legit,35,False,True
+16630.0,57.95,safe,legit,35,False,True
+9323.0,35.95,safe,legit,35,False,True
+1546.0,59.0,FLAGGED,legit,75,True,True
+9500.0,59.0,FLAGGED (blacklist),fraud,75,True,True
+12839.0,92.0,FLAGGED (blacklist),legit,35,False,True
+4090.0,78.95,FLAGGED,legit,75,True,True
+12695.0,50.0,FLAGGED (blacklist),legit,75,True,True
+15007.0,946.8,FLAGGED,legit,50,False,True
+2581.0,49.0,FLAGGED,legit,75,True,True
+6550.0,15.0,FLAGGED (blacklist),legit,75,True,True
+12695.0,113.0,FLAGGED (blacklist),legit,75,True,True
+7919.0,30.0,FLAGGED (blacklist),legit,75,True,True
+8394.0,161.0,FLAGGED (blacklist),legit,35,False,True
+1804.0,107.95,safe,legit,35,False,True
+13470.0,100.0,safe,legit,35,False,True
+7919.0,29.0,FLAGGED (blacklist),legit,75,True,True
+7563.0,57.0,safe,legit,35,False,True
+17469.0,172.26,safe,legit,35,False,True
+11814.0,30.95,safe,legit,35,False,True
+16980.0,50.0,safe,legit,35,False,True
+18098.0,335.0,FLAGGED,legit,40,False,True
+10186.0,88.0,safe,legit,35,False,True
+8886.0,108.5,safe,legit,35,False,True
+16632.0,30.95,FLAGGED (blacklist),legit,75,True,True
+17480.0,288.24,FLAGGED (blacklist),legit,40,False,True
+18227.0,763.03,FLAGGED (blacklist),legit,50,False,True
+17720.0,226.0,FLAGGED,legit,40,False,True
+1724.0,75.0,FLAGGED,legit,75,True,True
+13672.0,87.0,safe,legit,35,False,True
+14216.0,103.97,safe,legit,35,False,True
+10057.0,87.95,FLAGGED (blacklist),legit,75,True,True
+9500.0,59.0,FLAGGED (blacklist),legit,75,True,True
+5829.0,34.99,safe,legit,35,False,True
+13260.0,169.95,FLAGGED (blacklist),legit,35,False,True
+12695.0,445.0,FLAGGED (blacklist),legit,80,True,True
+10493.0,35.95,safe,legit,35,False,True
+7585.0,110.0,FLAGGED (blacklist),legit,35,False,True
+2803.0,445.0,FLAGGED (blacklist),legit,80,True,True
+13108.0,226.0,FLAGGED,legit,40,False,True
+4482.0,261.95,FLAGGED,legit,40,False,True
